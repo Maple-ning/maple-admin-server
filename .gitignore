@@ -1,0 +1,16 @@
+/target/
+target/
+
+.idea/
+*.iml
+
+*.log
+
+application-local.yml
+application-*.local.yml
+
+.classpath
+.project
+.settings/
+
+/.mvn/wrapper/maven-wrapper.jar
